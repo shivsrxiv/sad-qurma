@@ -1,0 +1,8 @@
+title: sad qurma
+description: a collection of my everythings
+author: shiv
+url: "https://shivsrxiv.github.io"
+baseurl: "/sad-qurma"
+
+markdown: kramdown
+permalink: pretty
